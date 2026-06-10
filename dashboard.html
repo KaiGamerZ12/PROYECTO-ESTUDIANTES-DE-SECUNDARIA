@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Administrador</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="dashboard-body">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="logo-sidebar">
+
+        <i class="fa-solid fa-school"></i>
+
+        <h2>COLEGIO</h2>
+
+    </div>
+
+    <ul>
+
+        <li class="activo">
+            <a href="#">
+                <i class="fa-solid fa-house"></i>
+                Inicio
+            </a>
+        </li>
+
+        <li>
+            <a href="lista-estudiantes.html">
+                <i class="fa-solid fa-user-graduate"></i>
+                Estudiantes
+            </a>
+        </li>
+
+        <li>
+            <a href="matriculas.html">
+                <i class="fa-solid fa-file-signature"></i>
+                Matrículas
+            </a>
+        </li>
+
+        <li>
+            <a href="pensiones.html">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                Pensiones
+            </a>
+        </li>
+
+        <li>
+            <a href="reportes.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Reportes
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+                Configuración
+            </a>
+        </li>
+
+        <li>
+            <a href="Login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar Sesión
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- CONTENIDO -->
+
+<main class="contenido">
+
+    <div class="header-dashboard">
+
+        <div>
+
+            <h1>Dashboard</h1>
+
+            <p>
+                Bienvenido Administrador
+            </p>
+
+        </div>
+
+        <div class="fecha">
+
+            <span id="fechaActual"></span>
+
+        </div>
+
+    </div>
+
+    <!-- TARJETAS -->
+
+    <section class="cards">
+
+        <div class="card azul">
+
+            <div>
+
+                <p>Total Estudiantes</p>
+
+                <h2>25</h2>
+
+            </div>
+
+            <i class="fa-solid fa-users"></i>
+
+        </div>
+
+        <div class="card verde">
+
+            <div>
+
+                <p>Grados</p>
+
+                <h2>6</h2>
+
+            </div>
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+        </div>
+
+        <div class="card naranja">
+
+            <div>
+
+                <p>Secciones</p>
+
+                <h2>8</h2>
+
+            </div>
+
+            <i class="fa-solid fa-user-group"></i>
+
+        </div>
+
+    </section>
+
+    <!-- PANEL -->
+
+    <section class="dashboard-grid">
+
+        <div class="grafico">
+
+            <h3>
+                Estudiantes por Grado
+            </h3>
+
+            <div class="barras">
+
+                <div class="barra b1"></div>
+                <div class="barra b2"></div>
+                <div class="barra b3"></div>
+                <div class="barra b4"></div>
+                <div class="barra b5"></div>
+                <div class="barra b6"></div>
+
+            </div>
+
+        </div>
+
+        <div class="actividad">
+
+            <h3>
+                Actividad Reciente
+            </h3>
+
+            <ul>
+
+                <li>
+                    Juan Pérez fue registrado
+                </li>
+
+                <li>
+                    María López actualizada
+                </li>
+
+                <li>
+                    Pago de pensión confirmado
+                </li>
+
+                <li>
+                    Reporte mensual generado
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

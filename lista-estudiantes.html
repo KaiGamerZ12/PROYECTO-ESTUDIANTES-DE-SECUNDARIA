@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lista de Estudiantes</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="dashboard-body">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo-sidebar">
+
+<i class="fa-solid fa-school"></i>
+
+<h2>COLEGIO</h2>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Inicio
+</a>
+</li>
+
+<li>
+<a href="registro-estudiante.html">
+<i class="fa-solid fa-user-plus"></i>
+Registrar Estudiante
+</a>
+</li>
+
+<li class="activo">
+<a href="lista-estudiantes.html">
+<i class="fa-solid fa-users"></i>
+Lista Estudiantes
+</a>
+</li>
+
+<li>
+<a href="matriculas.html">
+<i class="fa-solid fa-file-signature"></i>
+Matrículas
+</a>
+</li>
+
+<li>
+<a href="pensiones.html">
+<i class="fa-solid fa-money-bill-wave"></i>
+Pensiones
+</a>
+</li>
+
+<li>
+<a href="reportes.html">
+<i class="fa-solid fa-chart-column"></i>
+Reportes
+</a>
+</li>
+
+<li>
+<a href="Login.html">
+<i class="fa-solid fa-right-from-bracket"></i>
+Cerrar Sesión
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- CONTENIDO -->
+
+<main class="contenido">
+
+<div class="header-dashboard">
+
+<div>
+
+<h1>Lista de Estudiantes</h1>
+
+<p>
+Administración de estudiantes
+</p>
+
+</div>
+
+</div>
+
+<!-- BARRA SUPERIOR -->
+
+<div class="acciones-tabla">
+
+<input
+type="text"
+placeholder="Buscar estudiante...">
+
+<button class="btn-verde">
+
+<i class="fa-solid fa-plus"></i>
+
+Nuevo
+
+</button>
+
+<button class="btn-azul">
+
+<i class="fa-solid fa-file-excel"></i>
+
+Exportar Excel
+
+</button>
+
+<button class="btn-rojo">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Exportar PDF
+
+</button>
+
+<button class="btn-negro">
+
+<i class="fa-solid fa-print"></i>
+
+Imprimir
+
+</button>
+
+</div>
+
+<!-- TABLA -->
+
+<div class="tabla-contenedor">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>#</th>
+<th>Nombre</th>
+<th>Edad</th>
+<th>DNI</th>
+<th>Grado</th>
+<th>Sección</th>
+<th>Correo</th>
+<th>Acciones</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>1</td>
+<td>Juan Pérez</td>
+<td>15</td>
+<td>12345678</td>
+<td>3° Secundaria</td>
+<td>A</td>
+<td>juan@gmail.com</td>
+
+<td>
+
+<button class="editar">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+<button class="eliminar">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+<td>María López</td>
+<td>16</td>
+<td>87654321</td>
+<td>4° Secundaria</td>
+<td>B</td>
+<td>maria@gmail.com</td>
+
+<td>
+
+<button class="editar">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+<button class="eliminar">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+<td>Carlos Ramírez</td>
+<td>14</td>
+<td>11223344</td>
+<td>2° Secundaria</td>
+<td>A</td>
+<td>carlos@gmail.com</td>
+
+<td>
+
+<button class="editar">
+
+<i class="fa-solid fa-pen"></i>
+
+</button>
+
+<button class="eliminar">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

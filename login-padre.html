@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login Padre de Familia</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(
+135deg,
+#5b21b6,
+#a855f7);
+
+}
+
+.login-container{
+
+width:450px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+.encabezado{
+
+text-align:center;
+margin-bottom:25px;
+
+}
+
+.encabezado i{
+
+font-size:70px;
+color:#7c3aed;
+margin-bottom:15px;
+
+}
+
+.encabezado h2{
+
+color:#5b21b6;
+margin-bottom:8px;
+
+}
+
+.encabezado p{
+
+color:#666;
+
+}
+
+.imagen-padre{
+
+text-align:center;
+margin-bottom:20px;
+
+}
+
+.imagen-padre img{
+
+width:120px;
+
+}
+
+.input-group{
+
+margin-bottom:15px;
+
+}
+
+.input-group input{
+
+width:100%;
+padding:14px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:15px;
+
+}
+
+.btn-login{
+
+width:100%;
+padding:15px;
+background:#7c3aed;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+margin-top:10px;
+
+}
+
+.btn-login:hover{
+
+background:#9333ea;
+
+}
+
+.error{
+
+text-align:center;
+margin-top:15px;
+color:red;
+font-weight:bold;
+
+}
+
+.volver{
+
+display:block;
+text-align:center;
+margin-top:20px;
+text-decoration:none;
+color:#7c3aed;
+font-weight:bold;
+
+}
+
+.info{
+
+margin-top:20px;
+padding:12px;
+background:#f3e8ff;
+border-radius:10px;
+text-align:center;
+font-size:14px;
+color:#5b21b6;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="encabezado">
+
+<i class="fa-solid fa-users"></i>
+
+<h2>Padre de Familia</h2>
+
+<p>Consulta de pensiones e información académica</p>
+
+</div>
+
+<div class="imagen-padre">
+
+<img src="img/padre.png" alt="Padre de Familia">
+
+</div>
+
+<form id="loginPadre">
+
+<div class="input-group">
+
+<input
+type="text"
+id="usuario"
+placeholder="Usuario">
+
+</div>
+
+<div class="input-group">
+
+<input
+type="password"
+id="password"
+placeholder="Contraseña">
+
+</div>
+
+<button
+type="submit"
+class="btn-login">
+
+Ingresar
+
+</button>
+
+</form>
+
+<p id="mensajeError" class="error"></p>
+
+<div class="info">
+
+<i class="fa-solid fa-circle-info"></i>
+Acceso para consultar pensiones, asistencia y datos del estudiante.
+
+</div>
+
+<a href="Login.html" class="volver">
+
+← Volver a selección de roles
+
+</a>
+
+</div>
+
+<script>
+
+document
+.getElementById("loginPadre")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let usuario =
+document.getElementById("usuario").value;
+
+let password =
+document.getElementById("password").value;
+
+if(usuario==="padre"
+&&
+password==="12345"){
+
+window.location.href=
+"panel-padre.html";
+
+}
+else{
+
+document.getElementById("mensajeError")
+.innerHTML=
+"❌ Usuario o contraseña incorrectos";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

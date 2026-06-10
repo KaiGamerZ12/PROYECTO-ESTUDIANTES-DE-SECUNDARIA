@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pensiones</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body class="dashboard-body">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo-sidebar">
+
+<i class="fa-solid fa-school"></i>
+
+<h2>COLEGIO</h2>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Inicio
+</a>
+</li>
+
+<li>
+<a href="registro-estudiante.html">
+<i class="fa-solid fa-user-plus"></i>
+Estudiantes
+</a>
+</li>
+
+<li>
+<a href="matriculas.html">
+<i class="fa-solid fa-file-signature"></i>
+Matrículas
+</a>
+</li>
+
+<li class="activo">
+<a href="pensiones.html">
+<i class="fa-solid fa-money-bill-wave"></i>
+Pensiones
+</a>
+</li>
+
+<li>
+<a href="reportes.html">
+<i class="fa-solid fa-chart-column"></i>
+Reportes
+</a>
+</li>
+
+<li>
+<a href="Login.html">
+<i class="fa-solid fa-right-from-bracket"></i>
+Cerrar Sesión
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- CONTENIDO -->
+
+<main class="contenido">
+
+<div class="header-dashboard">
+
+<div>
+
+<h1>Control de Pensiones</h1>
+
+<p>
+Administración de pagos escolares
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETAS -->
+
+<section class="cards">
+
+<div class="card morado">
+
+<div>
+
+<p>Total Recaudado</p>
+
+<h2>S/ 12,500</h2>
+
+</div>
+
+<i class="fa-solid fa-wallet"></i>
+
+</div>
+
+<div class="card verde">
+
+<div>
+
+<p>Pensiones Pagadas</p>
+
+<h2>85%</h2>
+
+</div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+</div>
+
+<div class="card rojo">
+
+<div>
+
+<p>Pendientes</p>
+
+<h2>15%</h2>
+
+</div>
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+</div>
+
+</section>
+
+<!-- TABLA -->
+
+<div class="tabla-contenedor">
+
+<h2>Historial de Pensiones</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Estudiante</th>
+<th>Mes</th>
+<th>Monto</th>
+<th>Estado</th>
+<th>Boleta</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>001</td>
+<td>Juan Pérez</td>
+<td>Junio</td>
+<td>S/ 250</td>
+<td class="estado-activo">Pagado</td>
+
+<td>
+
+<button class="btn-azul">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Boleta
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>002</td>
+<td>María López</td>
+<td>Junio</td>
+<td>S/ 250</td>
+<td class="estado-pendiente">Pendiente</td>
+
+<td>
+
+<button class="btn-rojo">
+
+<i class="fa-solid fa-clock"></i>
+
+Pendiente
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>003</td>
+<td>Carlos Ruiz</td>
+<td>Junio</td>
+<td>S/ 250</td>
+<td class="estado-activo">Pagado</td>
+
+<td>
+
+<button class="btn-azul">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Boleta
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
